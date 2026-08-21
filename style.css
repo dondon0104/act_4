@@ -5,7 +5,7 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: linear-gradient(135deg, #eef4ff, #dfeaff);
+  background: linear-gradient(135deg, #47ba45, #0a7931);
   min-height: 100vh;
   display: flex;
   align-items: center;
@@ -24,7 +24,7 @@ body {
 .login-box h2 {
   margin: 0 0 10px;
   text-align: center;
-  color: #1f2937;
+  color: #023816;
   font-size: 2rem;
 }
 
